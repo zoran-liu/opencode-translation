@@ -68,7 +68,7 @@ the desktop app. Restart the client (or open a new session), then verify with
 
 - Follow releases automatically: `opencode plugin add opencode-translation@latest`
   (checks on startup and every 24 hours).
-- Pin a version: `opencode plugin add opencode-translation@0.1.0`.
+- Pin a version: `opencode plugin add opencode-translation@0.1.1`.
 
 ### 2. From GitHub
 

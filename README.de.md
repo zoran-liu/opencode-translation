@@ -34,7 +34,7 @@ Installiert aus npm in die **globale** Konfiguration, sodass es sowohl in der TU
 
 - Releases automatisch folgen: `opencode plugin add opencode-translation@latest`
   (prüft beim Start und alle 24 Stunden).
-- Version pinnen: `opencode plugin add opencode-translation@0.1.0`.
+- Version pinnen: `opencode plugin add opencode-translation@0.1.1`.
 
 ### 2. Von GitHub
 

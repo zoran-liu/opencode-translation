@@ -33,7 +33,7 @@ opencode plugin add opencode-translation
 npm から**グローバル**設定にインストールされるため、TUI とデスクトップアプリの両方で動作します。クライアントを再起動する（または新しいセッションを開く）と、`opencode plugin list` で確認できます。
 
 - リリースを自動的に追従：`opencode plugin add opencode-translation@latest`（起動時および 24 時間ごとに確認）。
-- バージョンを固定：`opencode plugin add opencode-translation@0.1.0`。
+- バージョンを固定：`opencode plugin add opencode-translation@0.1.1`。
 
 ### 2. GitHub から
 

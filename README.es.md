@@ -33,7 +33,7 @@ opencode plugin add opencode-translation
 Instala desde npm en la configuración **global**, por lo que funciona tanto en la TUI como en la aplicación de escritorio. Reinicia el cliente (o abre una nueva sesión) y luego verifica con `opencode plugin list`.
 
 - Seguir las versiones automáticamente: `opencode plugin add opencode-translation@latest` (comprueba al iniciar y cada 24 horas).
-- Fijar una versión: `opencode plugin add opencode-translation@0.1.0`.
+- Fijar una versión: `opencode plugin add opencode-translation@0.1.1`.
 
 ### 2. Desde GitHub
 

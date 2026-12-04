@@ -34,7 +34,7 @@ npm에서 **전역** 설정으로 설치하므로 TUI와 데스크톱 앱 모두
 
 - 릴리스 자동 추적: `opencode plugin add opencode-translation@latest`
   (시작 시 그리고 24시간마다 확인).
-- 버전 고정: `opencode plugin add opencode-translation@0.1.0`.
+- 버전 고정: `opencode plugin add opencode-translation@0.1.1`.
 
 ### 2. GitHub에서
 

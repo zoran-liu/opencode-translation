@@ -34,7 +34,7 @@ Installe depuis npm dans la configuration **globale**, ce qui fonctionne à la f
 
 - Suivre automatiquement les versions : `opencode plugin add opencode-translation@latest`
   (vérifie au démarrage et toutes les 24 heures).
-- Épingler une version : `opencode plugin add opencode-translation@0.1.0`.
+- Épingler une version : `opencode plugin add opencode-translation@0.1.1`.
 
 ### 2. Depuis GitHub
 

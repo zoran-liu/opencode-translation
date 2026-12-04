@@ -1,6 +1,6 @@
 {
   "name": "opencode-translation",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "OpenCode plugin that translates command, skill and agent descriptions for TUI and GUI, with a free or local model.",
   "type": "module",
   "license": "MIT",

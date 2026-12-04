@@ -33,7 +33,7 @@ opencode plugin add opencode-translation
 从 npm 安装到**全局**配置，因此在 TUI 和桌面应用中都能使用。重启客户端（或打开新会话），然后用 `opencode plugin list` 验证。
 
 - 自动跟随发布版本：`opencode plugin add opencode-translation@latest`（启动时以及每 24 小时检查一次）。
-- 固定版本：`opencode plugin add opencode-translation@0.1.0`。
+- 固定版本：`opencode plugin add opencode-translation@0.1.1`。
 
 ### 2. 从 GitHub 安装
 

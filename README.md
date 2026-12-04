@@ -1,5 +1,7 @@
 # opencode-translation
 
+**English** | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Español](README.es.md) | [Português](README.pt.md) | [Русский](README.ru.md)
+
 OpenCode V2 plugin that translates **command, skill and agent (subagent)
 descriptions** with a local model — in both the **TUI** and the **GUI
 (desktop app)**. TUI-local palette commands (built-in TUI commands and other
@@ -51,17 +53,41 @@ one server-side transform localizes both interfaces:
 
 ## Install
 
-Requires OpenCode V2 (tested against 2.3.2). Quick install (npm, global config):
+Requires OpenCode V2 (tested against 2.3.2). The npm package ships the
+prebuilt GUI bundle — no build step needed. Pick any method:
+
+### 1. One-line CLI (recommended)
 
 ```sh
 opencode plugin add opencode-translation
 ```
 
-Bilingual guide with copy-paste install prompts for the Desktop chat / TUI:
-[docs/i18n.md](docs/i18n.md). Or configure manually:
+Installs from npm into the **global** config, so it works in both the TUI and
+the desktop app. Restart the client (or open a new session), then verify with
+`opencode plugin list`.
+
+- Follow releases automatically: `opencode plugin add opencode-translation@latest`
+  (checks on startup and every 24 hours).
+- Pin a version: `opencode plugin add opencode-translation@0.1.0`.
+
+### 2. From GitHub
+
+```sh
+opencode plugin add github:zoran-liu/opencode-translation
+# or follow a branch:
+opencode plugin add github:zoran-liu/opencode-translation#main
+```
+
+Git HTTPS/SSH URLs work as well (private repositories use your existing Git
+credentials).
+
+### 3. Manual config
+
+Add it to a project `opencode.json` (server + TUI), or to the **global**
+config `~/.config/opencode/opencode.json` — the global config is **required
+for the desktop GUI**:
 
 ```jsonc
-// opencode.json (project) — server + TUI
 {
   "plugins": ["opencode-translation"]
 }
@@ -80,18 +106,40 @@ With options:
 }
 ```
 
-(For development you can also point `package` at a local checkout path.)
-
-For the **GUI**, the plugin must also be listed in the **global** config
-(`~/.config/opencode/opencode.json`). The npm package ships the prebuilt GUI
-bundle; only a local checkout needs to build it once:
+### 4. Local development checkout
 
 ```sh
+git clone https://github.com/zoran-liu/opencode-translation.git
+cd opencode-translation
 bun install
-bun run build   # writes dist/gui-experimental.cjs
+bun run build   # writes dist/gui-experimental.cjs (GUI bundle)
 ```
 
-Then open Settings → **Translation** in the desktop app, or run the
+Then point `package` at the checkout path, or drop the directory into
+`.opencode/plugins/` (project) / `~/.config/opencode/plugins/` (global):
+
+```jsonc
+{
+  "plugins": ["/absolute/path/to/opencode-translation"]
+}
+```
+
+### 5. Let the agent install it for you
+
+Paste a ready-made prompt into the OpenCode Desktop chat or the TUI input —
+bilingual (中文/English) guide with copy-paste install prompts:
+[docs/i18n.md](docs/i18n.md).
+
+### Update / remove
+
+```sh
+opencode plugin update opencode-translation
+opencode plugin remove opencode-translation
+```
+
+### First steps
+
+Open Settings → **Translation** in the desktop app, or run the
 “Translation settings” palette command. In the TUI, press **Ctrl+P** and use
 the palette entries **Translation: menu**, **Translation: refresh** and
 **Translation: edit description**.

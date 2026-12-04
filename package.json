@@ -32,7 +32,8 @@
     "src",
     "dist",
     "docs",
-    "README.md"
+    "README.md",
+    "README.*.md"
   ],
   "scripts": {
     "build": "vite build",

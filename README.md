@@ -51,7 +51,14 @@ one server-side transform localizes both interfaces:
 
 ## Install
 
-Requires OpenCode V2 (tested against 2.3.2).
+Requires OpenCode V2 (tested against 2.3.2). Quick install (npm, global config):
+
+```sh
+opencode plugin add opencode-translation
+```
+
+Bilingual guide with copy-paste install prompts for the Desktop chat / TUI:
+[docs/i18n.md](docs/i18n.md). Or configure manually:
 
 ```jsonc
 // opencode.json (project) — server + TUI
